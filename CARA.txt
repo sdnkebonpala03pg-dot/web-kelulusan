@@ -1,0 +1,8 @@
+1. Upload "Data Kelulusan.xlsx" ke Google Drive
+2. Ganti format nya menjadi Google Spreadsheet. Lihat caranya di video yang kemarin.
+3. Tambahkan script Google Apps Script.
+4. Paste script dari kode.gs.txt, kemudian ganti ID Spreadsheetnya dengan ID anda.
+5. Publikasikan sebagai Web App. hingga mendapatkan url nya.
+6. Buka index.html, kemudian cari bagian <script>, masukkan url google apps script di sana. 
+7. Jalankan index.html
+8. Bisa disematkan di Google Sites atau diupload di web sekolah.
